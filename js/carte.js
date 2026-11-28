@@ -166,6 +166,10 @@ HISTOIRE.carte = (function () {
     'centrafrique': /^(Central African Republic)$/,
     'guinee-equatoriale': /^(Spanish Guinea|Equatorial Guinea)$/,
     'lesotho': /^(Basutoland|Lesotho)$/,
+    'eswatini': /^(Swaziland|Eswatini)$/,
+    'guyana': /^(British Guiana|Guyana)$/,
+    'suriname': /^(Surinam|Dutch Guiana|Suriname)$/,
+    'belize': /^(Belize)$/,
     'afrique-du-sud': /^(Cape Colony|Zulu|Zululand|Natal|Transvaal|Orange Free State|Union of South Africa|South Africa)$/
   };
 
