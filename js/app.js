@@ -232,9 +232,9 @@
     document.body.className = '';
     var T = HISTOIRE.empiresTransversal || {};
     var empires = HISTOIRE.empires.slice().sort(function (a, b) { return a.debut - b.debut; });
-    var min = -600, max = 1950;
+    var min = -600, max = 2000;
     function pos(a) { return Math.max(0, Math.min(100, (a - min) / (max - min) * 100)); }
-    var graduations = [-500, 1, 500, 1000, 1500, 1900].map(function (a) {
+    var graduations = [-500, 1, 500, 1000, 1500, 2000].map(function (a) {
       return '<span class="frise-emp-grad" style="left:' + pos(a) + '%">' + U.esc(a === 1 ? 'an 1' : U.annee(a)) + '</span>';
     }).join('');
     var barres = empires.map(function (e) {
