@@ -34,7 +34,7 @@
         '<div class="cartes">' +
           '<a class="carte carte-noire" href="#/carte"><h3>Explorer la carte</h3><p>Faites défiler deux mille ans de frontières et retrouvez les événements là où ils ont eu lieu.</p><span class="bouton bouton-blanc">Ouvrir la carte</span></a>' +
           '<a class="carte" href="#/pays"><h3>Lire par pays</h3><p>Chaque pays découpé en phases : le récit, ce qui fait consensus, ce qui fait débat, ce qu\'on raconte moins.</p><span class="bouton bouton-gris">Choisir un pays</span></a>' +
-          '<a class="carte" href="#/empires"><h3>Royaumes disparus</h3><p>Incas, Rome, Mongols, Mali, Angkor : comment ils ont dominé, pourquoi ils sont tombés, et ce qu\'on en retient.</p><span class="bouton bouton-gris">Voir les empires</span></a>' +
+          '<a class="carte" href="#/empires"><h3>Royaumes disparus</h3><p>Incas, Rome, Carthage, Mongols, Mali, Angkor : comment ils ont dominé, pourquoi ils sont tombés, et ce qu\'on en retient.</p><span class="bouton bouton-gris">Voir les empires</span></a>' +
         '</div>' +
         '<p class="note">Les grandes lignes font souvent consensus. Les causes, les chiffres et les jugements beaucoup moins : c\'est ce que ce site veut montrer.</p>' +
         '<div class="chiffres">' +

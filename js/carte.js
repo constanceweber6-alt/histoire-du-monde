@@ -170,6 +170,8 @@ HISTOIRE.carte = (function () {
     'guyana': /^(British Guiana|Guyana)$/,
     'suriname': /^(Surinam|Dutch Guiana|Suriname)$/,
     'belize': /^(Belize)$/,
+    'trinite-et-tobago': /^(Trinidad|Trinidad and Tobago)$/,
+    'bahamas': /^(Bahamas|Bahamas, The)$/,
     'afrique-du-sud': /^(Cape Colony|Zulu|Zululand|Natal|Transvaal|Orange Free State|Union of South Africa|South Africa)$/
   };
 
