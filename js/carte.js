@@ -172,6 +172,8 @@ HISTOIRE.carte = (function () {
     'belize': /^(Belize)$/,
     'trinite-et-tobago': /^(Trinidad|Trinidad and Tobago)$/,
     'bahamas': /^(Bahamas|Bahamas, The)$/,
+    'samoa': /^(Samoa|Western Samoa)$/,
+    'vanuatu': /^(New Hebrides|Vanuatu)$/,
     'afrique-du-sud': /^(Cape Colony|Zulu|Zululand|Natal|Transvaal|Orange Free State|Union of South Africa|South Africa)$/
   };
 
