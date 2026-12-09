@@ -134,7 +134,7 @@ HISTOIRE.ajouterPays({
       chapo: "Le pays connaît coups d'État, guerre civile et assassinats politiques. Il devient une plaque tournante du trafic de cocaïne. L'armée prend de nouveau le pouvoir en novembre 2025.",
       recit: [
         "En 1980, João Bernardo Vieira, dit Nino, renverse Luís Cabral. Une guerre civile éclate en 1998 et 1999. Vieira, revenu au pouvoir, est assassiné en 2009 par des militaires. Dans les années 2000, des cartels sud-américains utilisent le pays comme relais vers l'Europe.",
-        "Umaro Sissoco Embaló, élu en 2020, dissout le Parlement et gouverne par décret. Le 26 novembre 2025, à la veille de l'annonce des résultats de la présidentielle, des militaires le renversent. Le général Horta N'Tam, proche d'Embaló, dirige la transition et fixe les élections au 6 décembre 2026, mais en octobre le gouvernement juge que les conditions ne sont pas réunies."
+        "Umaro Sissoco Embaló, élu en 2020, dissout le Parlement et gouverne par décret. Le 26 novembre 2025, à la veille de l'annonce des résultats de la présidentielle, des militaires le renversent. Le général Horta N'Tam, proche d'Embaló, dirige la transition. Un référendum, boycotté par l'opposition, instaure en août 2026 un régime présidentiel fort. Prévues le 6 décembre 2026, les élections sont reportées en novembre au 26 novembre 2028."
       ],
       consensus: [
         "La Guinée-Bissau a connu plusieurs coups d'État et tentatives de putsch.",
@@ -148,7 +148,7 @@ HISTOIRE.ajouterPays({
             { titre: "Un putsch réel", texte: "L'armée a voulu empêcher une crise post-électorale et rétablir l'ordre.", qui: "Junte militaire" },
             { titre: "Une manœuvre", texte: "Le coup aurait été arrangé pour empêcher l'annonce de la victoire de l'opposition, la junte étant dirigée par un proche d'Embaló.", qui: "Opposition, analystes, Fernando Dias" }
           ],
-          etat: "La CEDEAO a suspendu le pays ; la junte s'est depuis brouillée avec Embaló, à qui elle refuse le retour."
+          etat: "La CEDEAO a suspendu le pays ; la junte s'est depuis brouillée avec Embaló, à qui elle refuse le retour, et a repoussé les élections à 2028."
         }
       ],
       moinsConnu: "L'archipel des Bijagos, réserve de biosphère, abrite des hippopotames qui nagent en mer d'une île à l'autre, un comportement très rare.",
@@ -157,7 +157,8 @@ HISTOIRE.ajouterPays({
         { annee: 1998, titre: "Guerre civile", lieu: [11.86, -15.6] },
         { annee: 2009, titre: "Assassinat de Nino Vieira", lieu: [11.86, -15.6] },
         { annee: 2020, titre: "Élection d'Umaro Sissoco Embaló", lieu: [11.86, -15.6] },
-        { annee: 2025, titre: "Coup d'État du 26 novembre", lieu: [11.86, -15.6] }
+        { annee: 2025, titre: "Coup d'État du 26 novembre", lieu: [11.86, -15.6] },
+        { annee: 2026, titre: "Référendum et report des élections à 2028", lieu: [11.86, -15.6] }
       ]
     }
   ]

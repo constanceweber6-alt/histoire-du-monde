@@ -3,7 +3,7 @@ HISTOIRE.ajouterPays({
   nom: 'Gambie',
   region: 'afrique-ouest',
   accroche: "Les cercles de pierres de Wassu, des royaumes mandingues sous l'empire du Mali, l'île James au cœur de la traite, une colonie britannique en forme de ruban le long du fleuve, Dawda Jawara, vingt-deux ans de Yahya Jammeh, puis une transition démocratique imposée par la CEDEAO en 2017.",
-  intro: "La Gambie, plus petit pays d'Afrique continentale, est une bande de terre de quelques dizaines de kilomètres de large qui suit le fleuve Gambie et s'enfonce dans le Sénégal. Ses frontières, fixées par un accord franco-britannique en 1889, épousent le cours du fleuve. Indépendante en 1965, elle a été gouvernée par Dawda Jawara puis, de 1994 à 2017, par Yahya Jammeh, dont le départ a été obtenu par une intervention militaire ouest-africaine. Adama Barrow, président depuis 2017, brigue un troisième mandat le 5 décembre 2026.",
+  intro: "La Gambie, plus petit pays d'Afrique continentale, est une bande de terre de quelques dizaines de kilomètres de large qui suit le fleuve Gambie et s'enfonce dans le Sénégal. Ses frontières, fixées par un accord franco-britannique en 1889, épousent le cours du fleuve. Indépendante en 1965, elle a été gouvernée par Dawda Jawara puis, de 1994 à 2017, par Yahya Jammeh, dont le départ a été obtenu par une intervention militaire ouest-africaine. Adama Barrow, président depuis 2017, a été réélu pour un troisième mandat le 5 décembre 2026.",
   sources: "Arnold Hughes et David Perfect, A Political History of The Gambia ; Donald Wright, The World and a Very Small Place in Africa ; Florence Mahoney, Stories of Senegambia ; Charlotte Quinn, Mandingo Kingdoms of the Senegambia.",
   phases: [
     {
@@ -134,7 +134,7 @@ HISTOIRE.ajouterPays({
       chapo: "Le lieutenant Yahya Jammeh gouverne vingt-deux ans par la peur. Battu en 2016, il est forcé de partir par la CEDEAO. Adama Barrow engage une transition.",
       recit: [
         "En 1994, le lieutenant Yahya Jammeh renverse Jawara. Son régime fait disparaître des opposants et des journalistes, et en 2005 des dizaines de migrants ouest-africains sont tués. Jammeh prétend guérir le sida par des plantes.",
-        "En décembre 2016, il perd l'élection face à Adama Barrow, reconnaît sa défaite puis la conteste. L'intervention des troupes de la CEDEAO, en janvier 2017, l'oblige à s'exiler en Guinée équatoriale. Une commission vérité documente ses crimes. Deux projets de Constitution échouent, et Barrow, réélu en 2021, est candidat à un troisième mandat le 5 décembre 2026."
+        "En décembre 2016, il perd l'élection face à Adama Barrow, reconnaît sa défaite puis la conteste. L'intervention des troupes de la CEDEAO, en janvier 2017, l'oblige à s'exiler en Guinée équatoriale. Une commission vérité documente ses crimes. Deux projets de Constitution échouent. Réélu en 2021, Barrow obtient un troisième mandat le 5 décembre 2026 avec environ 39 % des voix, devant Ousainou Darboe, qui reconnaît sa défaite."
       ],
       consensus: [
         "Le régime de Jammeh a été marqué par des violations massives des droits humains.",
@@ -148,7 +148,7 @@ HISTOIRE.ajouterPays({
             { titre: "Légitime", texte: "La Constitution de 1997, toujours en vigueur, ne limite pas le nombre de mandats.", qui: "Adama Barrow, National People's Party" },
             { titre: "Une trahison", texte: "Barrow avait promis de ne faire que trois ans de transition, puis de limiter les mandats.", qui: "Opposition, United Democratic Party, société civile" }
           ],
-          etat: "Barrow promet une nouvelle Constitution limitant les mandats s'il obtient une majorité ; l'élection a lieu le 5 décembre 2026."
+          etat: "Barrow a été réélu le 5 décembre 2026 lors d'un scrutin jugé pacifique par les observateurs ; il promet de relancer une réforme constitutionnelle limitant les mandats."
         }
       ],
       moinsConnu: "En Gambie, on vote en déposant une bille dans un bidon aux couleurs du candidat choisi, un système conçu pour les électeurs analphabètes.",
@@ -157,7 +157,7 @@ HISTOIRE.ajouterPays({
         { annee: 2005, titre: "Massacre de migrants", lieu: [13.3, -16.7] },
         { annee: 2016, titre: "Élection d'Adama Barrow", lieu: [13.45, -16.58] },
         { annee: 2017, titre: "Intervention de la CEDEAO et exil de Jammeh", lieu: [13.45, -16.58] },
-        { annee: 2026, titre: "Élection présidentielle du 5 décembre", lieu: [13.45, -16.58] }
+        { annee: 2026, titre: "Réélection d'Adama Barrow pour un troisième mandat", lieu: [13.45, -16.58] }
       ]
     }
   ]

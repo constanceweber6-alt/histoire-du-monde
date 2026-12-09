@@ -42,7 +42,9 @@
           '<div><strong>' + c.phases + '</strong><span>Phases</span></div>' +
           '<div><strong>' + c.debats + '</strong><span>Débats</span></div>' +
           '<div><strong>' + c.evenements + '</strong><span>Événements</span></div>' +
+          '<div><strong>' + HISTOIRE.empires.length + '</strong><span>Empires</span></div>' +
         '</div>' +
+        '<p class="note maj">Dernière mise à jour : décembre 2026.</p>' +
       '</section>';
   }
 
@@ -64,9 +66,27 @@
     }).join('');
     app.innerHTML =
       '<section class="pointilles"><div class="entete-claire conteneur"><p class="surtitre">Pays et régions</p><h1 class="titre-1">Choisir<br>un pays</h1>' +
-      '<p class="chapo">' + HISTOIRE.pays.length + ' pays regroupés en ' + HISTOIRE.regions.length + ' régions. D\'autres suivront.</p></div>' +
-      '<div class="conteneur">' + html + '</div></section>';
+      '<p class="chapo">' + HISTOIRE.pays.length + ' pays regroupés en ' + HISTOIRE.regions.length + ' régions : tous les États membres de l\'ONU, ainsi que le Vatican, le Kosovo et Taïwan.</p>' +
+      '<div class="recherche"><input type="search" id="recherche-pays" placeholder="Rechercher un pays" aria-label="Rechercher un pays" autocomplete="off"></div></div>' +
+      '<div class="conteneur">' + html + '<p class="recherche-vide" hidden>Aucun pays ne correspond à cette recherche.</p></div></section>';
     animer();
+    var champ = document.getElementById('recherche-pays');
+    function norm(t) { return t.normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase().replace(/[^a-z0-9]+/g, ' ').trim(); }
+    var cartes = Array.prototype.slice.call(app.querySelectorAll('.carte-pays')).map(function (el) {
+      var h = el.querySelector('h3'); return { el: el, nom: norm(h ? h.textContent : '') };
+    });
+    champ.addEventListener('input', function () {
+      var q = norm(champ.value);
+      cartes.forEach(function (c) { c.el.style.display = !q || c.nom.indexOf(q) !== -1 ? '' : 'none'; });
+      var total = 0;
+      app.querySelectorAll('.region-bloc').forEach(function (bloc) {
+        var vis = Array.prototype.some.call(bloc.querySelectorAll('.carte-pays'), function (el) { return el.style.display !== 'none'; });
+        bloc.style.display = vis ? '' : 'none';
+        if (vis) total++;
+        bloc.classList.add('vu');
+      });
+      app.querySelector('.recherche-vide').hidden = total > 0;
+    });
   }
 
   /* ---------- Region ---------- */

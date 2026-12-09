@@ -512,3 +512,10 @@ input[type="range"] { width: 100%; accent-color: var(--accent); }
   .frise-emp-axe { margin-left: 110px; }
   .frise-emp-nom { width: 100px; font-size: 11px; }
 }
+
+/* ---------- Recherche de pays ---------- */
+.recherche { margin-top: 28px; max-width: 420px; }
+.recherche input { width: 100%; font: inherit; font-size: 16px; padding: 14px 20px; border-radius: 999px; border: 2px solid var(--gris-2); background: var(--blanc); color: var(--noir); outline: none; }
+.recherche input:focus { border-color: var(--noir); }
+.recherche-vide { color: var(--gris-4); font-size: 16px; margin: 20px 0 60px; }
+.accueil .note.maj { margin-top: 26px; font-size: 12px; letter-spacing: 0.08em; }
