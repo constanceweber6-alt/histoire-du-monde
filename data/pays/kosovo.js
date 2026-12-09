@@ -135,7 +135,7 @@ HISTOIRE.ajouterPays({
       chapo: "Administré par l'ONU, le Kosovo proclame son indépendance en 2008. Le dialogue avec la Serbie progresse peu et le pays traverse une longue crise politique.",
       recit: [
         "La résolution 1244 de l'ONU confie le Kosovo à une administration internationale. Des Serbes et des Roms fuient les représailles ; en mars 2004, des émeutes visent les Serbes et leurs églises. Le 17 février 2008, le Parlement proclame l'indépendance ; la Cour internationale de justice juge en 2010 qu'elle ne viole pas le droit international.",
-        "L'accord de Bruxelles de 2013 prévoit une normalisation avec la Serbie, mais le nord, à majorité serbe, reste contesté ; en 2023, un commando serbe attaque à Banjska. Albin Kurti, Premier ministre depuis 2021, gagne trois élections entre février 2025 et juin 2026, sans parvenir à faire élire un président. Son nouveau gouvernement est approuvé le 13 septembre 2026."
+        "L'accord de Bruxelles de 2013 prévoit une normalisation avec la Serbie, mais le nord, à majorité serbe, reste contesté ; en 2023, un commando serbe attaque à Banjska. Albin Kurti, Premier ministre depuis 2021, gagne trois élections entre février 2025 et juin 2026, sans parvenir à faire élire un président. Son nouveau gouvernement est approuvé le 13 septembre 2026. Le même mois, le tribunal spécial pour le Kosovo, à La Haye, condamne l'ancien président Hashim Thaçi, ex-chef politique de l'UÇK, à 25 ans de prison pour crimes de guerre. Le 7 octobre, un accord avec l'opposition permet enfin d'élire une présidente, l'économiste Justina Shiroka Pula, et d'éviter un quatrième scrutin."
       ],
       consensus: [
         "Le Kosovo est reconnu par une centaine d'États.",
@@ -159,7 +159,7 @@ HISTOIRE.ajouterPays({
         { annee: 2010, titre: "Avis de la Cour internationale de justice", lieu: [52.09, 4.3] },
         { annee: 2013, titre: "Accord de Bruxelles", lieu: [50.85, 4.35] },
         { annee: 2023, titre: "Attaque de Banjska", lieu: [42.98, 20.75] },
-        { annee: 2026, titre: "Nouveau gouvernement Kurti", lieu: [42.66, 21.17] }
+        { annee: 2026, titre: "Nouveau gouvernement Kurti, élection de Justina Shiroka Pula à la présidence", lieu: [42.66, 21.17] }
       ]
     }
   ]

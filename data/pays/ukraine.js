@@ -170,7 +170,7 @@ HISTOIRE.ajouterPays({
       chapo: "Indépendante en 1991, l'Ukraine se tourne peu à peu vers l'Europe. La Russie annexe la Crimée en 2014 puis lance une invasion à grande échelle en 2022.",
       recit: [
         "Le 24 août 1991, l'Ukraine proclame son indépendance, approuvée par plus de 90 % des votants en décembre. En 1994, elle renonce à l'arsenal nucléaire hérité de l'URSS en échange de garanties de sécurité (mémorandum de Budapest). La révolution orange (2004) puis la révolution de Maïdan (2013 à 2014) témoignent du choix européen d'une grande partie de la population.",
-        "En 2014, la Russie annexe la Crimée et soutient des séparatistes dans le Donbass. Le 24 février 2022, elle lance une invasion à grande échelle. L'armée ukrainienne repousse l'offensive sur Kiev, mais la guerre s'installe dans la durée : fin 2025, la Russie occupait environ un cinquième du territoire. En novembre 2026, les combats se poursuivent alors que des négociations de paix sont menées sous l'égide des États-Unis."
+        "En 2014, la Russie annexe la Crimée et soutient des séparatistes dans le Donbass. Le 24 février 2022, elle lance une invasion à grande échelle. L'armée ukrainienne repousse l'offensive sur Kiev, mais la guerre s'installe dans la durée : fin 2025, la Russie occupait environ un cinquième du territoire. Fin 2026, les combats se poursuivent et les négociations menées sous l'égide des États-Unis piétinent."
       ],
       consensus: [
         "L'indépendance de 1991 a été approuvée par plus de 90 % des votants, y compris en Crimée par une majorité.",

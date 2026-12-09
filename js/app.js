@@ -29,7 +29,7 @@
       '<section class="accueil pointilles">' +
         '<p class="surtitre">Projet</p>' +
         '<h1 class="titre-geant">Zones grises</h1>' +
-        '<p class="sous-titre">L\'histoire des pays d\'Europe, d\'Asie, d\'Afrique, des Amériques et d\'Océanie depuis l\'an 1, avec ses certitudes, ses débats et ses zones d\'ombre.</p>' +
+        '<p class="sous-titre">L\'histoire de tous les pays du monde depuis l\'an 1, avec ses certitudes, ses débats et ses zones d\'ombre.</p>' +
         '<hr class="separateur">' +
         '<div class="cartes">' +
           '<a class="carte carte-noire" href="#/carte"><h3>Explorer la carte</h3><p>Faites défiler deux mille ans de frontières et retrouvez les événements là où ils ont eu lieu.</p><span class="bouton bouton-blanc">Ouvrir la carte</span></a>' +
@@ -339,10 +339,12 @@
         '</div>' +
         '<h2>Les choix assumés</h2>' +
         '<ul>' +
-          '<li><strong>Départ en l\'an 1.</strong> Il n\'y a pas d\'an 0 dans notre calendrier : on passe de 1 av. J.-C. à 1 apr. J.-C. Ce point de départ est lui-même un repère chrétien et européen, utilisé ici par commodité.</li>' +
+          '<li><strong>Départ en l\'an 1.</strong> Il n\'y a pas d\'an 0 dans notre calendrier : on passe de 1 av. J.-C. à 1 apr. J.-C. Ce point de départ est lui-même un repère chrétien et européen, utilisé ici par commodité. Seuls les royaumes disparus remontent plus loin, car certains, comme la Perse achéménide ou Carthage, ont disparu avant notre ère.</li>' +
           '<li><strong>Un découpage par pays.</strong> Chaque pays garde sa propre périodisation. Le « Moyen Âge » est une catégorie européenne qui a peu de sens en Chine ou en Inde.</li>' +
           '<li><strong>Des pays qui n\'existaient pas.</strong> Parler de « l\'Allemagne » ou de « l\'Italie » au IIe siècle est un anachronisme. On suit le territoire actuel pour se repérer, sans prétendre que la nation existait déjà.</li>' +
           '<li><strong>Le débat n\'est pas le relativisme.</strong> Présenter deux positions ne veut pas dire qu\'elles se valent. Quand la recherche a tranché, la rubrique « Aujourd\'hui » le dit. Les faits établis (génocides, crimes de masse documentés) ne sont pas présentés comme des opinions.</li>' +
+          '<li><strong>Des sources pour chaque pays.</strong> Chaque fiche se termine par quelques ouvrages de référence, choisis pour représenter plusieurs écoles quand le sujet est disputé.</li>' +
+          '<li><strong>Une histoire qui continue.</strong> La dernière phase de chaque pays va jusqu\'à aujourd\'hui. Les événements les plus récents sont les plus susceptibles d\'être revus : ils sont datés et mis à jour régulièrement.</li>' +
         '</ul>' +
         '<h2>Les royaumes disparus</h2>' +
         '<p>La page des empires disparus suit la même méthode, avec une rubrique en plus : les leçons qu\'on tire de leur chute. Chaque leçon est suivie de l\'objection qu\'on lui oppose, car les « leçons de l\'histoire » sont des interprétations, souvent utilisées pour défendre des causes actuelles.</p>' +

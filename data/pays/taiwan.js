@@ -135,7 +135,7 @@ HISTOIRE.ajouterPays({
       chapo: "La loi martiale est levée en 1987. Taïwan devient une démocratie, une puissance des semi-conducteurs, et fait face à une pression militaire croissante de la Chine.",
       recit: [
         "Lee Teng-hui, premier président né à Taïwan, démocratise le pays ; la première élection présidentielle directe a lieu en 1996. Le Parti démocrate progressiste (DPP) gagne la présidence en 2000. Taïwan devient le premier pays d'Asie à légaliser le mariage homosexuel en 2019. Le fabricant TSMC produit la majorité des puces les plus avancées du monde.",
-        "Lai Ching-te, du DPP, est élu président en 2024, tandis que l'opposition domine le Parlement. La Chine multiplie les manœuvres militaires autour de l'île. Les élections locales du 28 novembre 2026 sont un test majeur pour Lai, deux ans avant la présidentielle de 2028."
+        "Lai Ching-te, du DPP, est élu président en 2024, tandis que l'opposition domine le Parlement. La Chine multiplie les manœuvres militaires autour de l'île. Aux élections locales du 28 novembre 2026, le DPP remporte 10 des 22 villes et comtés, contre 5 en 2022, et reprend Taichung ; le Kuomintang en garde 11, dont Taipei, deux ans avant la présidentielle de 2028."
       ],
       consensus: [
         "Taïwan est une démocratie depuis les années 1990.",
@@ -158,7 +158,7 @@ HISTOIRE.ajouterPays({
         { annee: 1996, titre: "Première présidentielle directe", lieu: [25.04, 121.51] },
         { annee: 2019, titre: "Légalisation du mariage homosexuel", lieu: [25.04, 121.51] },
         { annee: 2024, titre: "Élection de Lai Ching-te", lieu: [25.04, 121.51] },
-        { annee: 2026, titre: "Élections locales", lieu: [25.04, 121.51] }
+        { annee: 2026, titre: "Élections locales : progression du DPP, le Kuomintang garde Taipei", lieu: [25.04, 121.51] }
       ]
     }
   ]

@@ -173,7 +173,7 @@ HISTOIRE.ajouterPays({
         "En juin 1967, la guerre des Six Jours donne à Israël Jérusalem-Est, la Cisjordanie, Gaza, le Golan et le Sinaï. La colonisation des territoires occupés commence. La guerre de 1973 est suivie de la paix avec l'Égypte (1979), qui récupère le Sinaï. En 1987, la première Intifada, soulèvement palestinien, éclate dans les territoires occupés."
       ],
       consensus: [
-        "Depuis 1967, la Cisjordanie et Gaza sont sous occupation israélienne au regard du droit international.",
+        "Depuis 1967, la Cisjordanie et Jérusalem-Est sont sous occupation israélienne au regard du droit international. Pour Gaza après le retrait de 2005, Israël conteste ce statut, que l'ONU et la Cour internationale de justice maintiennent.",
         "Le traité de paix de 1979 avec l'Égypte est le premier entre Israël et un pays arabe.",
         "La colonisation de la Cisjordanie est jugée illégale par la grande majorité des États et par la Cour internationale de justice."
       ],
@@ -203,7 +203,7 @@ HISTOIRE.ajouterPays({
       chapo: "Les accords d'Oslo font naître l'espoir d'une paix, puis échouent. L'attaque du Hamas le 7 octobre 2023 déclenche une guerre dévastatrice à Gaza.",
       recit: [
         "En 1993, Israël et l'OLP se reconnaissent mutuellement par les accords d'Oslo. L'Autorité palestinienne est créée. Mais le Premier ministre Yitzhak Rabin est assassiné par un extrémiste juif en 1995, les attentats suicides du Hamas et la colonisation se poursuivent. La seconde Intifada (2000 à 2005) fait des milliers de morts. Israël évacue Gaza en 2005 ; le Hamas en prend le contrôle en 2007, et le territoire est soumis à un blocus.",
-        "Le 7 octobre 2023, le Hamas attaque le sud d'Israël, tue environ 1 200 personnes, en majorité des civils, et enlève 251 otages. Israël lance une guerre à Gaza qui fait des dizaines de milliers de morts, détruit la plus grande partie du territoire et provoque une crise humanitaire et une famine. Un cessez-le-feu entre en vigueur le 10 octobre 2025 ; en novembre 2026, il reste très fragile, avec des frappes et des morts presque quotidiens."
+        "Le 7 octobre 2023, le Hamas attaque le sud d'Israël, tue environ 1 200 personnes, en majorité des civils, et enlève 251 otages. Israël lance une guerre à Gaza qui fait des dizaines de milliers de morts, détruit la plus grande partie du territoire et provoque une crise humanitaire et une famine. Un cessez-le-feu entre en vigueur le 10 octobre 2025 ; fin 2026, il reste très fragile : les frappes israéliennes se poursuivent, Israël contrôle encore une large partie du territoire, et la force internationale de stabilisation prévue par le plan américain n'est pas encore déployée."
       ],
       consensus: [
         "L'attaque du 7 octobre 2023 est la plus meurtrière de l'histoire d'Israël.",
