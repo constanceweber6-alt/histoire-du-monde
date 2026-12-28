@@ -30,6 +30,7 @@
         '<p class="surtitre">Projet</p>' +
         '<h1 class="titre-geant">Zones grises</h1>' +
         '<p class="sous-titre">L\'histoire de tous les pays du monde depuis l\'an 1, avec ses certitudes, ses débats et ses zones d\'ombre.</p>' +
+        '<button type="button" class="recherche-accueil" data-ouvrir-recherche><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="7"/><path d="M20 20l-4-4"/></svg><span>Rechercher un pays, un empire</span><kbd>/</kbd></button>' +
         '<hr class="separateur">' +
         '<div class="cartes">' +
           '<a class="carte carte-noire" href="#/carte"><h3>Explorer la carte</h3><p>Faites défiler deux mille ans de frontières et retrouvez les événements là où ils ont eu lieu.</p><span class="bouton bouton-blanc">Ouvrir la carte</span></a>' +
@@ -369,6 +370,7 @@
     var params = {};
     (parts[1] || '').split('&').forEach(function (kv) { if (kv) { var p = kv.split('='); params[p[0]] = decodeURIComponent(p[1] || ''); } });
 
+    if (HISTOIRE.recherche) HISTOIRE.recherche.fermer();
     HISTOIRE.particules.arreter();
     HISTOIRE.carte.quitter();
     var nom = chemin[0] || 'accueil';
