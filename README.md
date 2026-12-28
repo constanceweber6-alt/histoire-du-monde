@@ -23,6 +23,7 @@ index.html            page unique, routage par #/
 css/style.css         styles
 js/socle.js           espace de noms et utilitaires
 js/app.js             routeur, accueil, pages pays, régions, empires, méthode
+js/recherche.js       recherche rapide (loupe du dock, touche « / » ou Ctrl+K)
 js/carte.js           carte interactive (SVG, sans bibliothèque)
 js/frise.js           frise comparée
 js/particules.js      animation des en-têtes
